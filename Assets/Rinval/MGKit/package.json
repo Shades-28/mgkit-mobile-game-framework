@@ -1,0 +1,45 @@
+{
+  "name": "com.rinval.mgkit",
+  "version": "1.0.0",
+  "displayName": "MGKit — Mobile Game Framework",
+  "description": "Drop-in mobile game framework. Ordered service boot, scene transitions with full-screen loading overlay (smooth dual-timing progress), UI panel stack with back-button, popup queue, currency + animated coin-fly, GDPR/ATT consent, rate-us, safe area, haptics, pooled audio. 20+ drag-and-drop prefabs. 1125×2436 reference, TextMeshPro, mobile-optimized. Skip 4-6 weeks of foundation work.",
+  "unity": "2020.3",
+  "unityRelease": "0f1",
+  "keywords": [
+    "mobile",
+    "game-framework",
+    "starter-kit",
+    "template",
+    "bootstrap",
+    "loading-screen",
+    "scene-transition",
+    "ui-manager",
+    "popup-queue",
+    "audio-manager",
+    "haptic",
+    "safe-area",
+    "rate-us",
+    "gdpr",
+    "consent",
+    "att",
+    "currency",
+    "no-ads",
+    "ftue"
+  ],
+  "author": {
+    "name": "Rinval Games",
+    "email": "contact@rinvalai.com",
+    "url": "https://rinvalai.com"
+  },
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6",
+    "com.unity.ugui": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo Scenes",
+      "description": "Two-scene demo: bootstrap (boots globals, loads demo) + gameplay demo. Exercises every subsystem.",
+      "path": "Samples~/DemoScenes"
+    }
+  ]
+}

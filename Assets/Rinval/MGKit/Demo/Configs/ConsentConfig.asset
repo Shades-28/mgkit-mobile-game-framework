@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3b13c06054393349aa312dbcdeb53dd, type: 3}
+  m_Name: ConsentConfig
+  m_EditorClassIdentifier: 
+  _title: Privacy & Personalization
+  _body: 'We use analytics to improve this game.
+
+
+    Tap Accept to share anonymous
+    usage data, or Decline to opt out. You can change this anytime in Settings.'
+  _acceptLabel: Accept
+  _declineLabel: Decline
+  _privacyPolicyLabel: Privacy Policy
+  _privacyPolicyUrl: https://example.com/privacy
+  showPopupOnFirstLaunch: 1
+  waitForUserResponse: 1

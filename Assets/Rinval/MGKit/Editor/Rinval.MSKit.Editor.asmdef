@@ -1,0 +1,20 @@
+{
+    "name": "Rinval.MSKit.Editor",
+    "rootNamespace": "Rinval.MSKit.Editor",
+    "references": [
+        "Rinval.MSKit",
+        "Rinval.MSKit.Demo",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
